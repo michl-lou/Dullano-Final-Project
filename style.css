@@ -1,0 +1,66 @@
+/* Only what Tailwind can't do easily: fonts, fireflies, treeline, grain */
+
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+body { font-family: "Nunito", system-ui, sans-serif; }
+.font-display { font-family: "Fraunces", Georgia, serif; }
+.font-hand { font-family: "Caveat", cursive; }
+
+/* Soft paper grain over the whole page */
+body::after {
+  content: "";
+  position: fixed; inset: 0; pointer-events: none; z-index: 60;
+  opacity: .07;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Pine treeline divider. Fill colour is set per use with a modifier class */
+.treeline {
+  height: 90px;
+  background-repeat: repeat-x;
+  background-position: bottom;
+  background-size: auto 100%;
+}
+.treeline-pine {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 90'%3E%3Cg fill='%231f3a2e'%3E%3Cpolygon points='34,8 46,32 39,32 52,54 42,54 58,80 10,80 26,54 16,54 29,32 22,32'/%3E%3Crect x='31' y='80' width='6' height='10'/%3E%3Cpolygon points='116,30 126,50 120,50 131,68 123,68 136,90 96,90 109,68 101,68 112,50 106,50'/%3E%3C/g%3E%3C/svg%3E");
+}
+.treeline-fog {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 90'%3E%3Cg fill='%23eef2e8'%3E%3Cpolygon points='34,8 46,32 39,32 52,54 42,54 58,80 10,80 26,54 16,54 29,32 22,32'/%3E%3Crect x='31' y='80' width='6' height='10'/%3E%3Cpolygon points='116,30 126,50 120,50 131,68 123,68 136,90 96,90 109,68 101,68 112,50 106,50'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Fireflies: pure CSS, set position with --x / --y and timing with --d */
+.firefly {
+  position: absolute;
+  left: var(--x); top: var(--y);
+  width: 6px; height: 6px;
+  border-radius: 9999px;
+  background: #f1e59a;
+  box-shadow: 0 0 10px 3px rgba(241, 229, 154, .7);
+  opacity: 0;
+  animation: drift 9s ease-in-out infinite, glow 4s ease-in-out infinite;
+  animation-delay: var(--d), var(--d);
+}
+@keyframes drift {
+  0%, 100% { transform: translate(0, 0); }
+  33% { transform: translate(18px, -26px); }
+  66% { transform: translate(-14px, -12px); }
+}
+@keyframes glow {
+  0%, 100% { opacity: 0; }
+  50% { opacity: 1; }
+}
+
+/* Leaf-shaped photo frame */
+.leaf { border-radius: 0 50% 0 50%; }
+
+/* Gentle sway for the leaf icon in the nav */
+.sway { display: inline-block; transform-origin: bottom center; animation: sway 5s ease-in-out infinite; }
+@keyframes sway {
+  0%, 100% { transform: rotate(-6deg); }
+  50% { transform: rotate(6deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .firefly, .sway { animation: none; }
+  .firefly { opacity: .8; }
+  html { scroll-behavior: auto; }
+}

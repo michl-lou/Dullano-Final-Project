@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>[Your Name] | Portfolio</title>
+  <meta name="description" content="Personal portfolio of [Your Name]: skills, projects and contact.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pine: "#1f3a2e",
+            moss: "#5c7f4f",
+            fern: "#a3b899",
+            fog: "#eef2e8",
+            bark: "#6b4f3a",
+            glow: "#f1e59a"
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-fog text-pine overflow-x-hidden">
+
+  <div role="navigation" aria-label="Main" class="fixed top-0 inset-x-0 z-50 bg-pine/90 backdrop-blur text-fog">
+    <div class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-x-4 px-5 py-3">
+      <a href="#hero" class="font-display font-bold text-lg"><span class="sway">🌿</span>Michl_Lou</a>
+      <div class="flex gap-3 sm:gap-6 text-xs sm:text-sm font-semibold">
+        <a href="#about" class="hover:text-glow">About</a>
+        <a href="#skills" class="hover:text-glow">Skills</a>
+        <a href="#projects" class="hover:text-glow">Projects</a>
+        <a href="#exhibit" class="hover:text-glow">Exhibit</a>
+        <a href="#contact" class="hover:text-glow">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="hero" class="relative bg-pine text-fog pt-28 overflow-hidden">
+    <div class="firefly" style="--x:8%;--y:20%;--d:0s"></div>
+    <div class="firefly" style="--x:22%;--y:60%;--d:1.4s"></div>
+    <div class="firefly" style="--x:38%;--y:30%;--d:2.8s"></div>
+    <div class="firefly" style="--x:55%;--y:70%;--d:0.7s"></div>
+    <div class="firefly" style="--x:70%;--y:18%;--d:3.5s"></div>
+    <div class="firefly" style="--x:85%;--y:55%;--d:2.1s"></div>
+    <div class="firefly" style="--x:93%;--y:25%;--d:4.2s"></div>
+
+    <div class="relative max-w-5xl mx-auto px-5 pb-10 grid md:grid-cols-5 gap-10 items-center">
+      <div class="md:col-span-3 order-2 md:order-1">
+        <p class="font-hand text-2xl text-glow">hello, from the woods of Pontevedra</p>
+        <h1 class="font-display font-bold text-5xl sm:text-6xl leading-tight mt-2">Michael Dane Dullano</h1>
+        <p class="mt-5 text-lg text-fern max-w-md leading-relaxed">
+          Hello, my name is Michael Dane Dullano, nickname Michl_Lou. I love to design and explore new things.
+        </p>
+        <a href="#projects" class="inline-block mt-7 bg-glow text-pine font-bold px-6 py-3 rounded-full hover:bg-fern transition-colors">See what I built</a>
+      </div>
+
+      <div class="order-1 md:order-2 md:col-span-2 flex justify-center">
+        <div class="relative">
+          <div class="absolute -inset-3 leaf border-2 border-glow/60 rotate-3"></div>
+          <img src="images/profile-image.jpg" alt="Portrait of [Your Name] in neat attire against a plain background"
+               class="relative leaf w-56 h-64 sm:w-64 sm:h-72 object-cover bg-moss/40">
+        </div>
+      </div>
+    </div>
+    <div class="treeline treeline-fog"></div>
+  </div>
+
+  <div id="video" class="max-w-3xl mx-auto px-5 pt-6 pb-16 text-center">
+    <h2 class="font-display font-bold text-3xl">Meet me in 30 seconds</h2>
+    <p class="font-hand text-2xl text-moss mt-1">a quick hello and a look at my project</p>
+    <div class="mt-6 p-2 bg-pine rounded-3xl shadow-xl shadow-pine/20">
+      <video class="w-full rounded-2xl aspect-video bg-pine" controls preload="metadata" poster="images/profile.jpg">
+        <source src="intro.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+
+  <div id="about" class="bg-white/60">
+    <div class="max-w-5xl mx-auto px-5 py-16 grid md:grid-cols-3 gap-10">
+      <div>
+        <h2 class="font-display font-bold text-3xl">About me</h2>
+        <p class="font-hand text-2xl text-bark mt-3 rotate-[-2deg]">"Live Love CAS"</p>
+      </div>
+      <div class="md:col-span-2 space-y-4 leading-relaxed text-lg">
+        <p>From Pontevedra Capiz, where many forest, mountains, and green, you can find me exploring the beauty of nature.</p>
+        <p>Started enrolling at Filamer Christian University Inc in August 23, 2025 where I find myself enjoying in the tech field, every moemnts are rare because despite the difficulties and time consuming in this course we still made time for outings, exploring tech field, and having fun.</p>
+        <p>Because I believe that technology should be used to make the world a better place.</p>
+
+        <div class="mt-6 border-l-4 border-moss pl-5">
+          <p class="font-hand text-2xl text-moss">currently into…</p>
+          <ul class="mt-1 space-y-1">
+            <li>🎧 NIKI</li>
+            <li>🎮 Mobile Legends</li>
+            <li>📖 The Hunger Games</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div id="skills" class="max-w-5xl mx-auto px-5 py-16">
+    <h2 class="font-display font-bold text-3xl">Skills &amp; tools</h2>
+    <p class="font-hand text-2xl text-moss mt-1">things I actually use</p>
+
+    <div class="mt-8 grid md:grid-cols-3 gap-6">
+      <div class="bg-pine text-fog rounded-3xl p-6">
+        <h3 class="font-display font-bold text-xl">Design</h3>
+        <ul class="mt-4 flex flex-wrap gap-2 text-sm font-semibold">
+          <li class="bg-moss/50 rounded-full px-3 py-1">Adobe Photoshop</li>
+          <li class="bg-moss/50 rounded-full px-3 py-1">Canva</li>
+          <li class="bg-moss/50 rounded-full px-3 py-1">Figma</li>
+        </ul>
+      </div>
+      <div class="bg-moss text-white rounded-3xl p-6">
+        <h3 class="font-display font-bold text-xl">Frontend</h3>
+        <ul class="mt-4 flex flex-wrap gap-2 text-sm font-semibold">
+          <li class="bg-pine/40 rounded-full px-3 py-1">HTML</li>
+          <li class="bg-pine/40 rounded-full px-3 py-1">CSS</li>
+          <li class="bg-pine/40 rounded-full px-3 py-1">Tailwind CSS</li>
+        </ul>
+      </div>
+      <div class="bg-bark text-fog rounded-3xl p-6">
+        <h3 class="font-display font-bold text-xl">Back-end &amp; other</h3>
+        <ul class="mt-4 flex flex-wrap gap-2 text-sm font-semibold">
+          <li class="bg-fog/20 rounded-full px-3 py-1">Python</li>
+          <li class="bg-fog/20 rounded-full px-3 py-1">Git &amp; GitHub</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+ 
+  <div id="projects" class="bg-white/60">
+    <div class="max-w-5xl mx-auto px-5 py-16">
+      <h2 class="font-display font-bold text-3xl">Projects</h2>
+      <p class="font-hand text-2xl text-moss mt-1">a few things I grew</p>
+
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+
+        <div class="bg-fog rounded-3xl overflow-hidden border border-fern/60 flex flex-col">
+          <img src="images/project-1.jpg" alt="Screenshot of [Project 1 name]" class="w-full h-44 object-cover bg-fern/40">
+          <div class="p-5 flex flex-col gap-2 grow">
+            <h3 class="font-display font-bold text-xl">Figma Project</h3>
+            <p>I created this project to showcase my design skills and explore the capabilities of Figma</p>
+            <p class="text-sm"><span class="font-bold">My role:</span> Designer</p>
+            <p class="text-sm"><span class="font-bold">Tools:</span> Figma</p>
+          </div>
+        </div>
+
+        <div class="bg-fog rounded-3xl overflow-hidden border border-fern/60 flex flex-col">
+          <img src="images/project-2.jpg" alt="Screenshot of [Project 2 name]" class="w-full h-44 object-cover bg-fern/40">
+          <div class="p-5 flex flex-col gap-2 grow">
+            <h3 class="font-display font-bold text-xl">NextGen IT-BPM Intelligent Support System</h3>
+            <p>We Made this Project as a group where as I have my own team to build this project</p>
+            <p class="text-sm"><span class="font-bold">My role:</span> Project Manager</p>
+            <p class="text-sm"><span class="font-bold">Tools:</span> Figma and Stitch Ai</p>
+          </div>
+        </div>
+
+        <div class="bg-fog rounded-3xl overflow-hidden border border-fern/60 flex flex-col">
+          <img src="images/project-3.jpg" alt="Screenshot of [Project 3 name]" class="w-full h-44 object-cover bg-fern/40">
+          <div class="p-5 flex flex-col gap-2 grow">
+            <h3 class="font-display font-bold text-xl">CapiztaRun</h3>
+            <p>My Father let me practice Designing in this project because he wanted to see what I could do in my imagination and creativity.</p>
+            <p class="text-sm"><span class="font-bold">My role:</span> Designer</p>
+            <p class="text-sm"><span class="font-bold">Tools:</span> Adobe Photoshop</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- EXHIBIT -->
+  <div id="exhibit" class="max-w-5xl mx-auto px-5 py-16">
+    <h2 class="font-display font-bold text-3xl">Exhibit</h2>
+    <p class="font-hand text-2xl text-moss mt-1">Where as our seniors work to be rated</p>
+
+    <div class="mt-10 grid md:grid-cols-2 gap-x-8 gap-y-14">
+
+      <!-- Featured piece -->
+      <div class="md:col-span-2">
+        <div class="border-[10px] border-bark bg-white p-3 shadow-xl shadow-pine/20">
+          <img src="images/exhibit-1.jpg" alt="[Describe the featured image]" class="w-full h-56 sm:h-80 object-contain bg-fog">
+        </div>
+        <div class="mt-5 mx-auto max-w-2xl bg-white border border-fern rounded-xl p-5 shadow-sm">
+          <p class="text-base leading-relaxed">I chose this first piece because to appreciate our Professor Sir Villy Joe Delsacora who made this exhibit possible and to let us understand more about in the tech field.</p>
+        </div>
+      </div>
+
+      <!-- Piece 2 -->
+      <div>
+        <div class="border-[10px] border-bark bg-white p-3 shadow-xl shadow-pine/20">
+          <img src="images/exhibit-2.jpg" alt="[Describe image 2]" class="w-full h-52 object-contain bg-fog">
+        </div>
+        <div class="mt-5 mx-auto max-w-sm bg-white border border-fern rounded-xl p-5 shadow-sm">
+          <p class="text-sm leading-relaxed">The System that we enjoyed much because of the photobooth and to thanks our seniors who made this system. it was fun and enjoyable because of the suggested pose for the pictures.</p>
+        </div>
+      </div>
+
+      <!-- Piece 3 -->
+      <div>
+        <div class="border-[10px] border-bark bg-white p-3 shadow-xl shadow-pine/20">
+          <img src="images/exhibit-3.jpg" alt="[Describe image 3]" class="w-full h-52 object-contain bg-fog">
+        </div>
+        <div class="mt-5 mx-auto max-w-sm bg-white border border-fern rounded-xl p-5 shadow-sm">
+          <p class="text-sm leading-relaxed">and lastly the system we had fun too, because of the shooting zombies, where we can change our guns by scanning each qr code and finishing the zombie boss.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CONTACT + FOOTER -->
+  <div id="contact" class="bg-fog">
+    <div class="treeline treeline-pine"></div>
+  </div>
+  <div class="bg-pine text-fog -mt-px">
+    <div class="max-w-3xl mx-auto px-5 pt-4 pb-14 text-center">
+      <h2 class="font-display font-bold text-3xl">Let's talk</h2>
+      <p class="font-hand text-2xl text-glow mt-2">I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+      <div class="mt-7 flex flex-wrap justify-center gap-3 font-semibold">
+        <a href="mailto:danedullano@gmail.com" class="bg-glow text-pine px-5 py-2.5 rounded-full hover:bg-fern transition-colors">danedullano@gmail.com</a>
+        <a href="https://github.com/your-username" class="border border-fern px-5 py-2.5 rounded-full hover:bg-moss/40 transition-colors">GitHub</a>
+        
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
